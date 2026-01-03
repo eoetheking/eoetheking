@@ -1,0 +1,174 @@
+
+  body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 200vh;
+      margin: 0;
+      background-color: #eee;
+    }
+
+    /* ប្រអប់សរុប */
+    .box {
+      width: 400px;
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-radius: 25px;
+      text-align: center;
+      font-family: "Khmer OS Battambang", sans-serif;
+      background-color: #b6b4b4;
+    }
+
+    /* ប្រអប់ផ្ទុករូប */
+    
+  /* */
+    .image-container {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      display: flex;
+      justify-content: center; /* កណ្តាលផ្ដេក */
+      align-items: center;     /* កណ្តាលបញ្ឈរ */
+    }
+
+    /* រូបទាំងពីរ */
+    .image-container img {
+      position: absolute;
+      transition: opacity 0.3s;
+    }
+
+    .image1 {
+      z-index: 1;
+      width: 55%;
+      opacity: 0.9;
+    }
+
+    .image2 {
+      z-index: 2;
+      width: 45%;
+      top: 20px;
+      left: 25px;
+    }
+
+    /* អក្សរខាងក្រោមរូប */
+    .caption {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #333;
+    }
+    .text
+     {text-indent: 15px;
+      text-align: left;
+      font-size: medium;
+      color:black
+     }
+     .t
+     {
+      border:"1";
+      border-color:black;
+      background-color: black;
+      color:white;
+      font-weight: 100;
+      border-radius:50px
+      border-radius
+     }
+     .a{border:"0";border-color:white;background-color: white;color:black;width:60px}
+     .b{-ms-overflow-style: scrollbar;}
+    .border 
+    {
+      border-style:dashed;
+      border-radius: 25px;
+      border:2;
+      border-color:black;
+      stroke: #333;
+    }
+      .borderdotted
+    {
+      border-style:dotted;
+ 
+      border:2;
+     
+      border-color:black;
+     
+    }
+  .bordersolid
+    {
+      height:400px;
+      width:400px; 
+      border-style:solid;
+      border-radius: 0px;
+      border:4;
+      border-color:black;
+      stroke:solid black;
+      border-color:black;
+      margin:10px 20px 12px 15px;
+      padding: 6px 48px 18px 36px
+       }/* top right bottom left */ 
+ span
+  {
+    display: none;
+  }
+  .p:hover span{display:inline;}
+  .item
+  {
+    height:100px;
+    width:100px;
+
+    justify-content: center;
+    align-items:center;
+    background-color: aquamarine;
+    margin: 20px;
+  }
+.main
+{
+  display:flex;
+
+}
+.div
+{
+  width:730px;
+  max-width:750px;
+  align-items: center;
+  height:60px;
+  border:1;
+  border-style:solid;
+  border-radius:25px;
+  background-color:lightgreen;
+  color:white;
+  font-size:solid 14;
+  padding: 0px 12px 0px 12px;
+  display: flex;
+  margin:3px 25px;
+}
+
+
+.align
+{
+  justify-content: start;
+  align-items:center;
+  display: flex;
+  padding:10px 40px ;
+  margin:4px 15px;
+  transition: step-end;
+  transition-duration: 400ms;
+}
+.align:hover
+{
+  width: 65px;
+  border-radius: 24px;
+  background-color: white;
+  color:lightgreen;
+  transform: scale(1.2);
+  cursor:pointer;
+ 
+}
+.box2{width:25px;border-radius: 25px;color:red;}
+
+  
+
+    
+    
+  
+    
+    
+

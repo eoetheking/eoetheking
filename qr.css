@@ -1,0 +1,56 @@
+
+.form::before{
+    height: 100%;
+    width: 100%;
+    
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform:  translate(-50%,-50%);
+    background: repeating-conic-gradeient(from var(--a), #45f3ff 0%,#45f3ff 5%, transparent 5%, transparent 50%,blue);
+    filter:drop-shadow(0 15px 50px);
+    border-radius: 20px;
+    box-shadow: 0px 12px 40px rgba(0,0,0,0.1);
+    transition:all 0.6 ease-in-out;
+    animation: roatating 4s linear infinite;
+    animation-delay: -1s;
+
+}
+.form::after{
+    content: '';
+    position: absolute;
+    inset: 4px;
+    border-radius: 15px;
+    border:solid #25252b;
+    background:#2b2b39;
+}
+.form:hover{
+    width: 400px;
+    height: 600px;
+
+}
+@keyframes roatating{
+    0%{
+        --a:0deg;
+    }
+    100%{
+        --a:360deg;
+    }
+}
+
+.form label{
+    position: relative;
+    left:20px;
+        display:inline;
+        font-size: larger; 
+        font-weight: 200;    
+        padding:0px 25px 0px 0px;   
+}
+.form label input
+{   
+    width: 100px;
+    height:30px;
+    border: solid;
+    border-radius: 20px;
+    border-color: conic-gradient(form 45deg,red,yellow,lime,aqua,blue,magenta,red);
+}

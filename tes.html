@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <title>រូបត្រួតស៊ីគ្នា មានអក្សរ</title>
+  <style>
+    /* ដាក់ប្រអប់នៅកណ្តាលទំព័រ */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background-color: #eee;
+    }
+
+    /* ប្រអប់សរុប */
+    .box {
+      width: 400px;
+      padding: 10px;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      text-align: center;
+      font-family: "Khmer OS Battambang", sans-serif;
+      background-color: #f9f9f9;
+    }
+
+    /* ប្រអប់ផ្ទុករូប */
+    
+  /* */
+    .image-container {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      display: flex;
+      justify-content: center; /* កណ្តាលផ្ដេក */
+      align-items: center;     /* កណ្តាលបញ្ឈរ */
+    }
+
+    /* រូបទាំងពីរ */
+    .image-container img {
+      position: absolute;
+      transition: opacity 0.3s;
+    }
+
+    .image1 {
+      z-index: 1;
+      width: 55%;
+      opacity: 0.9;
+    }
+
+    .image2 {
+      z-index: 2;
+      width: 45%;
+      top: 20px;
+      left: 25px;
+    }
+
+    /* អក្សរខាងក្រោមរូប */
+    .caption {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <div class="image-container">
+      <img src="pic/mo.png" alt="រូបទី១" class="image1">
+      <img src="pic/62853bdc-e353-4922-8944-eac383791e8c.jpg-output.png" alt="រូបទី២" class="image2">
+    </div>
+    <div class="caption">
+      នេះជាអក្សរខាងក្រោមរូបភាព
+    </div>
+  </div>
+
+</body>
+
+</html>
+

@@ -1,0 +1,74 @@
+
+  body {
+      display: flex;
+   
+      height: 70vh;
+      margin: 70px 40px;
+      background-color: #eee;
+    }
+
+    /* ប្រអប់សរុប */
+    .box {
+      width: 400px;
+      padding: 40px;
+      border: 2px solid #ccc;
+      border-radius: 25px;
+      text-align: center;
+      font-family: "Khmer OS Battambang", sans-serif;
+      background-color: #b6b4b4;
+    }
+
+    /* ប្រអប់ផ្ទុករូប */
+    
+  /* */
+    .image-container {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      display: flex;
+      justify-content: center; /* កណ្តាលផ្ដេក */
+      align-items: center;     /* កណ្តាលបញ្ឈរ */
+    }
+
+    /* រូបទាំងពីរ */
+    .image-container img {
+      position: absolute;
+      transition: opacity 0.3s;
+    }
+
+    .image1 {
+      z-index: 1;
+      width: 55%;
+      opacity: 0.9;
+    }
+
+    .image2 {
+      z-index: 2;
+      width: 45%;
+      top: 20px;
+      left: 25px;
+    }
+
+    /* អក្សរខាងក្រោមរូប */
+    .caption {
+      margin-top: 10px;
+      font-size: 18px;
+      color: #333;
+    }
+    .text
+     {text-indent: 15px;
+      text-align: left;
+      font-size: medium;
+      color:black}
+      .div{
+        position: relative;
+        top:75vh;
+        margin-top: 10px;
+        padding: 10px;
+      }
+   .img2{
+    position: sticky;
+    height:50%;
+    width:100%;
+   
+   }
